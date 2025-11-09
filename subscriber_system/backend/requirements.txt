@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+python-dotenv==1.0.1
+supabase==2.10.0
+python-multipart==0.0.20
+sendgrid==6.11.0
+pydantic[email]==2.12.4
+requests==2.31.0
+openai>=1.0.0
